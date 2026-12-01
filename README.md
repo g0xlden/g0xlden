@@ -42,7 +42,7 @@ These projects were built with AI coding assistants. I read, test and document e
 
 ---
 
-# Hola, soy Fernando (g0xlden)
+# Hola, soy Fernando Dorado
 
 **Cybersecurity Trainee · SOC N1 / Soporte IT** · Salta, Argentina · Abierto a roles remotos y en LATAM
 
